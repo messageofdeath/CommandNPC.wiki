@@ -29,6 +29,7 @@ The -r flag picks a random command and executes that one command only.
 
 The -m flag is when you have a cooldown amount specified. When the player is in a cooldown and attempt to use the NPC, it will send them this message. (Usage: /npc cmdset -m [cdMsg...]) Note: When using other flags the cdMsg as to be the last things within the command.
 
+### syntax
 The -i flag when true, noPerm message doesn't send
 
 The -l flag when true, noMoney message doesn't send
